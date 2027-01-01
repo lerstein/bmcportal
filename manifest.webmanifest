@@ -1,0 +1,15 @@
+{
+  "name": "RC Portal",
+  "short_name": "RC Portal",
+  "description": "Teknisk kontroll, Wolfpack og håndbok for Road Captains",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#111316",
+  "theme_color": "#111316",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
